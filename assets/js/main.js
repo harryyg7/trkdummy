@@ -197,7 +197,7 @@
                 let innerTranslate = slideProgress * innerOffset;
 
                 gsap.set(swiper.slides[i].querySelector(".slide-inner"), {
-                    x: innerTranslate, // 👈 horizontal translate
+                    x: innerTranslate,
                 });
                 }
             },
@@ -1574,12 +1574,6 @@ $(document).ready(function () {
   setTheme("dark-theme");
 });
 
-
-
-
-
-
-    
     }); // End Document Ready Function
 
     
@@ -1781,5 +1775,4 @@ $(document).ready(function () {
 
 
   
-  })(jQuery); // End jQuery
-
+  })(jQuery); // End jQuery
